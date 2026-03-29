@@ -133,9 +133,9 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-950 via-purple-950 to-blue-950">
+    <div className="min-h-screen bg-gradient-to-b from-sky-800 via-sky-900 to-sky-800">
       {/* NAV */}
-      <nav className="sticky top-0 z-50 bg-blue-950/90 backdrop-blur-md border-b border-white/10">
+      <nav className="sticky top-0 z-50 bg-sky-800/90 backdrop-blur-md border-b border-white/10">
         <div className="max-w-6xl mx-auto px-4 flex items-center justify-between h-14">
           <button onClick={() => setTab('home')} className="flex items-center gap-2 text-white font-bold text-lg hover:text-yellow-300 transition">
             🏰 <span className="hidden sm:inline">Orlando 2026</span>
@@ -143,7 +143,7 @@ export default function App() {
           <div className="flex gap-1 overflow-x-auto">
             {tabs.map((t) => (
               <button key={t.id} onClick={() => setTab(t.id)}
-                className={`px-3 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-all ${tab === t.id ? 'bg-yellow-400 text-blue-950 shadow-lg shadow-yellow-400/25' : 'text-white/70 hover:text-white hover:bg-white/10'}`}>
+                className={`px-3 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-all ${tab === t.id ? 'bg-yellow-400 text-sky-800 shadow-lg shadow-yellow-400/25' : 'text-white/70 hover:text-white hover:bg-white/10'}`}>
                 <span className="mr-1">{t.emoji}</span><span className="hidden sm:inline">{t.label}</span>
               </button>
             ))}
@@ -157,16 +157,16 @@ export default function App() {
         {tab === 'home' && (
           <div>
             <div className="relative rounded-3xl overflow-hidden mt-6 shadow-2xl">
-              <img src="https://images.unsplash.com/photo-1597466599360-3b9775841aec?w=1400&h=700&fit=crop" alt="Disney Castle" className="w-full h-[50vh] sm:h-[60vh] object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-blue-950 via-blue-950/40 to-transparent" />
+              <img src="https://images.unsplash.com/photo-1568515387631-8b650bbcdb90?w=1400&h=800&fit=crop&crop=center" alt="Cinderella Castle Disney World" className="w-full h-[55vh] sm:h-[65vh] object-cover object-center" />
+              <div className="absolute inset-0 bg-gradient-to-t from-sky-800 via-sky-800/40 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-8 sm:p-12 text-center">
                 <p className="text-yellow-300 text-lg sm:text-xl font-semibold mb-2 tracking-widest uppercase">Villa Diaz Luxury — Menendez Mallo</p>
-                <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-white mb-4 drop-shadow-lg">Viaje a Orlando 2026</h1>
+                <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-white mb-4 drop-shadow-lg">Viaje Planazos Orlando 2026</h1>
                 <p className="text-white/80 text-lg sm:text-xl max-w-2xl mx-auto">Nuestra aventura familiar en Walt Disney World</p>
                 <div className="flex justify-center gap-3 mt-8 flex-wrap">
                   {tabs.map((t) => (
                     <button key={t.id} onClick={() => setTab(t.id)}
-                      className="bg-white/15 backdrop-blur-sm border border-white/20 text-white px-5 py-3 rounded-xl font-semibold hover:bg-yellow-400 hover:text-blue-950 hover:border-yellow-400 transition-all text-sm">
+                      className="bg-white/15 backdrop-blur-sm border border-white/20 text-white px-5 py-3 rounded-xl font-semibold hover:bg-yellow-400 hover:text-sky-800 hover:border-yellow-400 transition-all text-sm">
                       {t.emoji} {t.label}
                     </button>
                   ))}
@@ -182,7 +182,7 @@ export default function App() {
                 </div>
               ))}
             </div>
-            <div className="mt-8 bg-gradient-to-r from-yellow-400/10 to-purple-400/10 border border-yellow-400/20 rounded-2xl p-8 text-center">
+            <div className="mt-8 bg-gradient-to-r from-yellow-400/10 to-sky-400/10 border border-yellow-400/20 rounded-2xl p-8 text-center">
               <p className="text-3xl mb-4">✨</p>
               <p className="text-white/90 text-lg italic">"La magia no esta en el destino, esta en vivirlo juntos"</p>
               <p className="text-yellow-300/70 text-sm mt-3 font-semibold">— Familia Villa Diaz & Menendez Mallo</p>
@@ -224,7 +224,7 @@ export default function App() {
                       <div className="flex items-start justify-between mb-2"><span className="text-3xl">{i.emoji}</span><span className="text-yellow-300 font-bold text-sm">{i.price}</span></div>
                       <h4 className="text-white font-bold text-lg mb-1">{i.name}</h4>
                       <p className="text-white/40 text-sm mb-1">{i.loc}</p>
-                      <span className="inline-block bg-purple-500/20 text-purple-300 text-xs px-2 py-0.5 rounded-full mb-3">{i.type}</span>
+                      <span className="inline-block bg-sky-500/20 text-sky-300 text-xs px-2 py-0.5 rounded-full mb-3">{i.type}</span>
                       <div className="mt-2 pt-2 border-t border-white/10"><p className="text-yellow-300/70 text-sm">💡 {i.tip}</p></div>
                     </div>
                   ))}
@@ -269,7 +269,7 @@ export default function App() {
             <div className="space-y-6">
               {itinerary.map((d) => (
                 <div key={d.day} className="bg-white/5 border border-white/10 rounded-2xl overflow-hidden">
-                  <div className="bg-gradient-to-r from-blue-600/30 to-purple-600/30 p-5 border-b border-white/10">
+                  <div className="bg-gradient-to-r from-blue-600/30 to-sky-500/30 p-5 border-b border-white/10">
                     <div className="flex items-center gap-4">
                       <div className="w-14 h-14 bg-yellow-400 rounded-2xl flex items-center justify-center text-2xl shadow-lg shadow-yellow-400/25">{d.emoji}</div>
                       <div>
